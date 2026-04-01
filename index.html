@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dressy - TryOnAI | Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(180deg, #161638 0%, #252550 100%);
+            color: #e0e0f0;
+            min-height: 100vh;
+            line-height: 1.7;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+        .logo {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .logo h1 {
+            font-size: 36px;
+            font-weight: 900;
+            background: linear-gradient(135deg, #C4B5FF, #FF9ED0, #00D4FF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .logo p {
+            color: #9999bb;
+            font-size: 14px;
+            margin-top: 4px;
+        }
+        h2 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-top: 36px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        h3 {
+            font-size: 17px;
+            font-weight: 600;
+            color: #C4B5FF;
+            margin-top: 24px;
+            margin-bottom: 8px;
+        }
+        p, li {
+            font-size: 15px;
+            color: #b0b0cc;
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 20px;
+            margin-bottom: 16px;
+        }
+        li { margin-bottom: 6px; }
+        a {
+            color: #FF9ED0;
+            text-decoration: none;
+        }
+        a:hover { text-decoration: underline; }
+        .highlight {
+            background: rgba(196, 181, 255, 0.1);
+            border: 1px solid rgba(196, 181, 255, 0.2);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin: 16px 0;
+        }
+        .highlight p { margin-bottom: 0; }
+        .date {
+            text-align: center;
+            color: #666688;
+            font-size: 13px;
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+        .contact {
+            text-align: center;
+            margin-top: 16px;
+        }
+        .contact a {
+            color: #C4B5FF;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <h1>Dressy</h1>
+            <p>TryOnAI</p>
+        </div>
+
+        <h2>Privacy Policy</h2>
+        <p>This Privacy Policy describes how Dressy - TryOnAI ("Dressy", "we", "our", or "the app") collects, uses, and protects your information when you use our virtual try-on application.</p>
+
+        <div class="highlight">
+            <p><strong>Summary:</strong> Dressy sends your photos to our AI partner (Kling AI) to generate virtual try-on results. Your photos are processed in real-time and are not permanently stored by the AI provider. All other data stays on your device.</p>
+        </div>
+
+        <h2>1. Information We Collect</h2>
+
+        <h3>1.1 Photos You Provide</h3>
+        <p>When you use the virtual try-on feature, you provide two types of photos:</p>
+        <ul>
+            <li><strong>Your body photo</strong> - a photo of yourself taken with the camera or selected from your photo library</li>
+            <li><strong>Garment photo</strong> - a photo of the clothing item you want to try on</li>
+        </ul>
+        <p>These photos are used solely to generate virtual try-on results.</p>
+
+        <h3>1.2 Data Stored on Your Device</h3>
+        <p>The following data is stored locally on your device and never sent to any server:</p>
+        <ul>
+            <li><strong>Try-on results</strong> - generated images saved in your wardrobe history</li>
+            <li><strong>App preferences</strong> - settings like onboarding completion, tutorial status, and privacy consent</li>
+            <li><strong>Trial status</strong> - whether you've used your free try-on (stored in iOS Keychain for fraud prevention)</li>
+            <li><strong>Daily usage count</strong> - number of try-ons performed today</li>
+            <li><strong>Image cache</strong> - cached images for faster loading (max 500 MB, auto-cleaned)</li>
+        </ul>
+
+        <h3>1.3 Subscription Data</h3>
+        <p>Subscription purchases are handled entirely by Apple through the App Store. We do not collect, store, or have access to your payment information, credit card details, or Apple ID.</p>
+
+        <h2>2. How We Use Your Photos</h2>
+
+        <h3>2.1 AI Processing</h3>
+        <p>To generate virtual try-on results, your photos are sent to our AI processing partner:</p>
+        <ul>
+            <li><strong>Provider:</strong> Kling AI (operated by Kuaishou Technology)</li>
+            <li><strong>Endpoint:</strong> api.klingai.com</li>
+            <li><strong>Model:</strong> Kolors Virtual Try-On v1.5</li>
+        </ul>
+        <p>Your photos are:</p>
+        <ul>
+            <li>Compressed and resized (max 1024px) before transmission</li>
+            <li>Sent securely over HTTPS with JWT authentication</li>
+            <li>Processed in real-time to generate the try-on result</li>
+            <li>Not permanently stored by Kling AI after processing</li>
+        </ul>
+
+        <div class="highlight">
+            <p><strong>Important:</strong> You are shown a privacy disclaimer within the app and must explicitly consent before your first try-on. You can choose not to use the service if you do not agree.</p>
+        </div>
+
+        <h3>2.2 What We Do NOT Do</h3>
+        <ul>
+            <li>We do not sell your photos or personal data to third parties</li>
+            <li>We do not use your photos for advertising or marketing</li>
+            <li>We do not use facial recognition or biometric identification</li>
+            <li>We do not collect analytics, tracking data, or device identifiers</li>
+            <li>We do not store your photos on our own servers</li>
+        </ul>
+
+        <h2>3. Device Permissions</h2>
+        <ul>
+            <li><strong>Camera</strong> - to take photos of yourself and clothing items. You can also use the photo library instead.</li>
+            <li><strong>Photo Library</strong> - to select existing photos for try-on. Access is read-only through Apple's PhotosPicker.</li>
+        </ul>
+        <p>Both permissions are optional. You can revoke them at any time in iOS Settings.</p>
+
+        <h2>4. Data Storage & Security</h2>
+        <ul>
+            <li>All user data (try-on history, images, preferences) is stored locally on your device</li>
+            <li>Trial status is stored in the iOS Keychain, which is encrypted by the operating system</li>
+            <li>API communications use HTTPS encryption and JWT-based authentication</li>
+            <li>No data is stored on our servers - there are no user accounts or cloud storage</li>
+        </ul>
+
+        <h2>5. Data Deletion</h2>
+        <p>You have full control over your data:</p>
+        <ul>
+            <li><strong>Clear Cache</strong> - removes all cached images (Settings > Storage > Clear Cache)</li>
+            <li><strong>Delete All Data</strong> - permanently deletes all try-on history, saved images, and preferences (Settings > Delete All Data)</li>
+            <li><strong>Uninstall the app</strong> - removes all local data from your device. Note: trial status persists in the Keychain to prevent abuse.</li>
+        </ul>
+
+        <h2>6. Subscription & Payments</h2>
+        <ul>
+            <li><strong>Free tier:</strong> 1 virtual try-on (lifetime)</li>
+            <li><strong>Dressy Pro:</strong> $9.99/month for 3 try-ons per day</li>
+            <li>Payment is charged to your Apple ID account at confirmation of purchase</li>
+            <li>Subscription automatically renews unless cancelled at least 24 hours before the end of the current period</li>
+            <li>You can manage or cancel your subscription in your Apple ID Settings</li>
+        </ul>
+
+        <h2>7. Children's Privacy</h2>
+        <p>Dressy is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us and we will take steps to delete such information.</p>
+
+        <h2>8. Third-Party Services</h2>
+        <p>The only third-party service used by Dressy is:</p>
+        <ul>
+            <li><strong>Kling AI (Kuaishou Technology)</strong> - for AI-powered virtual try-on image processing. Their privacy policy governs how they handle data during processing.</li>
+            <li><strong>Apple App Store (StoreKit)</strong> - for subscription management and payment processing, governed by Apple's privacy policy.</li>
+        </ul>
+
+        <h2>9. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Changes will be reflected on this page with an updated "Last Updated" date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+        <h2>10. Contact Us</h2>
+        <p>If you have questions about this Privacy Policy or your data, please contact us:</p>
+
+        <div class="contact">
+            <a href="mailto:djumabaevb@gmail.com">djumabaevb@gmail.com</a>
+        </div>
+
+        <p class="date">Last Updated: April 1, 2026</p>
+    </div>
+</body>
+</html>
